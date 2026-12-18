@@ -1,28 +1,23 @@
-<div align="center">
-  <img src="public/icon-192.png" width="88" alt="" />
+# Mikasa
 
-  # Mikasa
+Mikasa acompanha finanças, treinos, estudos, trabalho, metas e hábitos numa
+agenda pessoal. A seção **Vida** cruza os registros dessas áreas para mostrar
+como elas aparecem juntas na sua rotina.
 
-  **Sua vida é complexa. Sua organização não precisa ser.**
+![Capa do Mikasa](https://raw.githubusercontent.com/Ryanluskas/mikasa/main/.github/cover.png)
 
-  Finanças, treinos, estudos, trabalho, metas e rotina em um único lugar —
-  e, principalmente, como tudo isso se conecta.
-</div>
+[Rodar localmente](#rodando-o-projeto) · [Ver as áreas](#o-que-tem-dentro) · [Arquitetura](#como-o-projeto-é-organizado)
 
----
+**Stack** — Next.js, TypeScript, Tailwind CSS, Prisma e SQLite.
 
 ## O que o Mikasa é
 
-Existem centenas de aplicativos que anotam quanto você gastou. Existem
-centenas que anotam que você treinou. O Mikasa reúne essas áreas num lugar só,
-mas não é isso que ele faz de diferente.
+Na seção **Vida**, cada achado mostra quantos dias sustentam a observação.
+Você pode ver, por exemplo, se nos dias em que dormiu mais também registrou
+mais energia. A leitura descreve o que aconteceu junto e indica quando ainda
+faltam dados.
 
-O diferencial é a **camada de vida**: a parte que olha para todas as áreas
-juntas e responde a pergunta que nenhum app isolado consegue responder —
-
-> **"Como essas coisas estão afetando a minha vida como um todo?"**
-
-Na prática, é isso:
+Veja exemplos de como esses achados aparecem no app.
 
 > **Sono e disposição andam juntos**
 > Você costuma marcar mais energia nos dias em que dormiu mais.
@@ -84,7 +79,7 @@ na Home, nem na navegação, nem no botão "+".
 Requisitos: **Node 20+**.
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/Ryanluskas/mikasa.git
 cd mikasa
 npm install
 cp .env.example .env
